@@ -1,7 +1,9 @@
+<a name="top"></a>
+
 <h1 align="center">Jit Nath</h1>
 
 <p align="center">
-  <img alt="Software Engineer, backend-focused full stack" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=3B82F6&center=true&vCenter=true&width=600&lines=Software+Engineer;Backend-focused+full+stack;Node.js+and+NestJS+APIs;React+and+Next.js+frontends"/><br/>
+  <b>AI-Native Full Stack Engineer</b><br/>
   TypeScript, Node.js, NestJS, React and Next.js | Kolkata, India
 </p>
 
@@ -13,10 +15,10 @@
 
 <p align="center">
   <a href="#about">About</a> |
+  <a href="#quick-tour">Quick tour</a> |
   <a href="#tech-stack">Tech stack</a> |
   <a href="#selected-work">Work</a> |
-  <a href="#experience">Experience</a> |
-  <a href="#github-activity">GitHub</a>
+  <a href="#experience">Experience</a>
 </p>
 
 ## About
@@ -24,6 +26,34 @@
 I am a software engineer with 2.8+ years of experience building web applications for healthcare, vehicle rental, HR tech and AI platforms. I mostly work on backends in Node.js and NestJS with TypeScript, with React or Next.js on the frontend.
 
 I can own a feature from schema design and REST APIs through to deployment, and I care about clean architecture and system design.
+
+## Quick tour
+
+Open the question you came with.
+
+<details>
+<summary>Have you built anything with AI?</summary>
+<br/>
+
+A multi-tenant AI chatbot SaaS with an embeddable widget and a RAG pipeline on pgvector and BullMQ, and [SourceSense.ai](https://github.com/Jeet-web2026/sourceAI), a document Q&A platform.
+
+</details>
+
+<details>
+<summary>Have you handled sensitive data?</summary>
+<br/>
+
+Yes. On [KinPath Surrogacy](https://kinpathsurrogacy.com/) I work with role-based access, encrypted storage, audit logs and secure documents on AWS S3.
+
+</details>
+
+<details>
+<summary>How can I reach you?</summary>
+<br/>
+
+Email [jeetnath2110@gmail.com](mailto:jeetnath2110@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/itz-jit-nath/).
+
+</details>
 
 ## Tech stack
 
@@ -34,6 +64,8 @@ I can own a feature from schema design and REST APIs through to deployment, and 
 | Frontend | <img alt="React" title="React" src="https://skillicons.dev/icons?i=react" height="40"/> <img alt="Next.js" title="Next.js" src="https://skillicons.dev/icons?i=nextjs" height="40"/> <img alt="Tailwind CSS" title="Tailwind CSS" src="https://skillicons.dev/icons?i=tailwind" height="40"/><br/>shadcn/ui |
 | Data | <img alt="PostgreSQL" title="PostgreSQL" src="https://skillicons.dev/icons?i=postgres" height="40"/> <img alt="MySQL" title="MySQL" src="https://skillicons.dev/icons?i=mysql" height="40"/><br/>pgvector |
 | Infrastructure and tools | <img alt="AWS" title="AWS" src="https://skillicons.dev/icons?i=aws" height="40"/> <img alt="Git" title="Git" src="https://skillicons.dev/icons?i=git" height="40"/> <img alt="GitHub" title="GitHub" src="https://skillicons.dev/icons?i=github" height="40"/><br/>S3, BullMQ |
+
+<p align="right"><a href="#top">Back to top</a></p>
 
 ## Selected work
 
@@ -77,6 +109,8 @@ A mental health tracking platform.
 
 </details>
 
+<p align="right"><a href="#top">Back to top</a></p>
+
 ## Experience
 
 <details open>
@@ -105,16 +139,12 @@ A mental health tracking platform.
 
 </details>
 
+<p align="right"><a href="#top">Back to top</a></p>
+
 ## Education
 
 - Bachelor of Computer Applications, Indira Gandhi National Open University (distance learning)
 - Higher Secondary, Nangi High School, Kolkata
-
-## GitHub activity
-
-<p align="center">
-  <img alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=Jeet-web2026&show_icons=true&theme=transparent&hide_border=true" width="60%"/>
-</p>
 
 ---
 

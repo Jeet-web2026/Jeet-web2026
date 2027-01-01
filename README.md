@@ -14,7 +14,7 @@ Kolkata, India
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/itz-jit-nath/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jeetnath2110@gmail.com)
 
-[About](#about) • [Quick Tour](#quick-tour) • [Tech Stack](#tech-stack) • [Selected Work](#selected-work) • [Experience](#experience) • [Education](#education)
+[About](#about) • [Quick Tour](#quick-tour) • [Selected Work](#selected-work) • [Experience](#experience) • [Education](#education)
 
 ---
 
@@ -53,22 +53,6 @@ Open to <b>Backend</b>, <b>Full-Stack</b>, and <b>AI Full-Stack Engineer</b> rol
 <br/>
 Shoot me an email at <a href="mailto:jeetnath2110@gmail.com">jeetnath2110@gmail.com</a> or connect with me on <a href="https://www.linkedin.com/in/itz-jit-nath/">LinkedIn</a>.
 </details>
-
----
-
-## Tech Stack
-
-| Category | Core Tools & Technologies |
-| :--- | :--- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js" height="32" alt="TypeScript, JavaScript"/> <br/> `TypeScript` `JavaScript` |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express" height="32" alt="Node.js, NestJS, Express"/> <br/> `Node.js` `NestJS` `REST APIs` `Microservices` `BullMQ` |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" height="32" alt="React, Next.js, Tailwind CSS"/> <br/> `React` `Next.js` `Tailwind CSS` `shadcn/ui` |
-| **Data & AI** | <img src="https://skillicons.dev/icons?i=postgres,mysql,redis" height="32" alt="PostgreSQL, MySQL, Redis"/> <br/> `PostgreSQL` `pgvector` `MySQL` `Redis` `RAG Pipelines` |
-| **Cloud & Tools** | <img src="https://skillicons.dev/icons?i=aws,git,github" height="32" alt="AWS, Git, GitHub"/> <br/> `AWS (S3)` `Git` `GitHub` |
-
-<p align="right"><a href="#top">↑ Back to top</a></p>
-
----
 
 ## Selected Work
 

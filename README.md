@@ -1,7 +1,7 @@
 <h1 align="center">Jit Nath</h1>
 
 <p align="center">
-  <b>Software Engineer | Backend-focused full stack</b><br/>
+  <img alt="Software Engineer, backend-focused full stack" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=3B82F6&center=true&vCenter=true&width=600&lines=Software+Engineer;Backend-focused+full+stack;Node.js+and+NestJS+APIs;React+and+Next.js+frontends"/><br/>
   TypeScript, Node.js, NestJS, React and Next.js | Kolkata, India
 </p>
 
@@ -9,6 +9,14 @@
   <a href="https://personal-portfolio-neon-nine.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-1F2937?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/itz-jit-nath/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-1F2937?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:jeetnath2110@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-1F2937?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
+
+<p align="center">
+  <a href="#about">About</a> |
+  <a href="#tech-stack">Tech stack</a> |
+  <a href="#selected-work">Work</a> |
+  <a href="#experience">Experience</a> |
+  <a href="#github-activity">GitHub</a>
 </p>
 
 ## About
@@ -29,7 +37,12 @@ I can own a feature from schema design and REST APIs through to deployment, and 
 
 ## Selected work
 
-### [KinPath Surrogacy](https://kinpathsurrogacy.com/) (Jan 2026 - present)
+<details open>
+<summary><b>KinPath Surrogacy</b> | Jan 2026 - present</summary>
+<br/>
+
+[Visit the site](https://kinpathsurrogacy.com/)
+
 A surrogacy services platform for intended parents, surrogates, donors and internal teams.
 
 - REST APIs on a microservices architecture for user management and healthcare workflows
@@ -37,13 +50,22 @@ A surrogacy services platform for intended parents, surrogates, donors and inter
 - Secure medical and legal document handling on AWS S3
 - Process tracking and multi-role communication, covered by unit and API tests
 
-### Reclaim Your Mind (Nov 2025 - present)
+</details>
+
+<details>
+<summary><b>Reclaim Your Mind</b> | Nov 2025 - present</summary>
+<br/>
+
 A mental health tracking platform.
 
 - Built core APIs, database models and business logic for the first delivery phase, which received strong client feedback
 - Added features and frontend-backend integration, with unit and API tests
 
-### More projects
+</details>
+
+<details>
+<summary><b>More projects</b> | AI, mobility, HR and healthcare</summary>
+<br/>
 
 | Project | Summary |
 |---|---|
@@ -53,18 +75,35 @@ A mental health tracking platform.
 | HR ERP | Employee lifecycle management with role-based workflows |
 | Hospital management system | Patient records, scheduling and staff access control |
 
+</details>
+
 ## Experience
 
-**Software Engineer, Tech Exactly, Kolkata** (Nov 2025 - present)
+<details open>
+<summary><b>Software Engineer, Tech Exactly, Kolkata</b> (Nov 2025 - present)</summary>
+<br/>
+
 - Build backend services in Node.js and NestJS, and ship full stack features with React and Next.js
 - Work across healthcare, HR tech and AI platform products
 
-**Backend Developer, Fusion Techlab, Kolkata** (Jul 2025 - Nov 2025)
+</details>
+
+<details>
+<summary><b>Backend Developer, Fusion Techlab, Kolkata</b> (Jul 2025 - Nov 2025)</summary>
+<br/>
+
 - Developed REST APIs with authentication and authorisation, and integrated them with frontend components
 
-**Web Developer, DIGITYX, Dumdum** (Apr 2024 - Jul 2025)
+</details>
+
+<details>
+<summary><b>Web Developer, DIGITYX, Dumdum</b> (Apr 2024 - Jul 2025)</summary>
+<br/>
+
 - Built several LMS platforms from scratch with admin, instructor and student roles
 - Delivered client projects end to end, independently, to production
+
+</details>
 
 ## Education
 

@@ -21,7 +21,7 @@
 
 ## About
 
-I am a software engineer with 2+ years of experience building web applications for healthcare, vehicle rental, HR tech and AI platforms. I mostly work on backends in Node.js and NestJS with TypeScript, with React or Next.js on the frontend.
+I am a software engineer with 2.8+ years of experience building web applications for healthcare, vehicle rental, HR tech and AI platforms. I mostly work on backends in Node.js and NestJS with TypeScript, with React or Next.js on the frontend.
 
 I can own a feature from schema design and REST APIs through to deployment, and I care about clean architecture and system design.
 
@@ -29,11 +29,11 @@ I can own a feature from schema design and REST APIs through to deployment, and 
 
 | Area | Tools |
 |---|---|
-| Languages | TypeScript, JavaScript |
-| Backend | Node.js, NestJS, REST APIs, microservices |
-| Frontend | React, Next.js, Tailwind CSS, shadcn/ui |
-| Data | PostgreSQL, MySQL, pgvector |
-| Infrastructure and tools | AWS S3, BullMQ, Git |
+| Languages | <img alt="TypeScript" title="TypeScript" src="https://skillicons.dev/icons?i=ts" height="40"/> <img alt="JavaScript" title="JavaScript" src="https://skillicons.dev/icons?i=js" height="40"/> |
+| Backend | <img alt="Node.js" title="Node.js" src="https://skillicons.dev/icons?i=nodejs" height="40"/> <img alt="NestJS" title="NestJS" src="https://skillicons.dev/icons?i=nestjs" height="40"/><br/>REST APIs, microservices |
+| Frontend | <img alt="React" title="React" src="https://skillicons.dev/icons?i=react" height="40"/> <img alt="Next.js" title="Next.js" src="https://skillicons.dev/icons?i=nextjs" height="40"/> <img alt="Tailwind CSS" title="Tailwind CSS" src="https://skillicons.dev/icons?i=tailwind" height="40"/><br/>shadcn/ui |
+| Data | <img alt="PostgreSQL" title="PostgreSQL" src="https://skillicons.dev/icons?i=postgres" height="40"/> <img alt="MySQL" title="MySQL" src="https://skillicons.dev/icons?i=mysql" height="40"/><br/>pgvector |
+| Infrastructure and tools | <img alt="AWS" title="AWS" src="https://skillicons.dev/icons?i=aws" height="40"/> <img alt="Git" title="Git" src="https://skillicons.dev/icons?i=git" height="40"/> <img alt="GitHub" title="GitHub" src="https://skillicons.dev/icons?i=github" height="40"/><br/>S3, BullMQ |
 
 ## Selected work
 

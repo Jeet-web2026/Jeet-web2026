@@ -1,154 +1,163 @@
 <a name="top"></a>
 
-<h1 align="center">Jit Nath</h1>
+<div align="center">
 
-<p align="center">
-  <b>AI-Native Full Stack Engineer</b><br/>
-  TypeScript, Node.js, NestJS, React and Next.js | Kolkata, India
-</p>
+# Hey, I'm Jit Nath
 
-<p align="center">
-  <a href="https://personal-portfolio-neon-nine.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-1F2937?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/itz-jit-nath/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-1F2937?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:jeetnath2110@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-1F2937?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
+**AI-Native Full-Stack Engineer**  
+Building scalable backends, production web apps, and practical AI systems  
+`TypeScript` · `Node.js` · `NestJS` · `React` · `Next.js` · `AWS`  
 
-<p align="center">
-  <a href="#about">About</a> |
-  <a href="#quick-tour">Quick tour</a> |
-  <a href="#tech-stack">Tech stack</a> |
-  <a href="#selected-work">Work</a> |
-  <a href="#experience">Experience</a>
-</p>
+Kolkata, India
+
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://personal-portfolio-neon-nine.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/itz-jit-nath/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jeetnath2110@gmail.com)
+
+<br/>
+
+[About](#about) • [Quick Tour](#quick-tour) • [Tech Stack](#tech-stack) • [Selected Work](#selected-work) • [Experience](#experience) • [Education](#education)
+
+</div>
+
+---
 
 ## About
 
-I am a software engineer with 2.8+ years of experience building web applications for healthcare, vehicle rental, HR tech and AI platforms. I mostly work on backends in Node.js and NestJS with TypeScript, with React or Next.js on the frontend.
+I'm a backend-focused full-stack engineer with **2.9+ years of experience** taking products from initial schema design to live production across **healthcare, transportation & mobility, HR tech, and AI**. 
 
-I can own a feature from schema design and REST APIs through to deployment, and I care about clean architecture and system design.
+I specialize in building clean, maintainable **Node.js / NestJS** backends and pairing them with responsive **React / Next.js** frontends. Whether it's a multi-tenant RAG pipeline or a HIPAA-conscious microservices platform, I focus on end-to-end ownership, solid architecture, and shipping solutions that actually move the needle.
 
-## Quick tour
+---
 
-Open the question you came with.
+## Quick Tour
+
+*Click to expand the question you came with:*
 
 <details>
-<summary>Have you built anything with AI?</summary>
+<summary><b>Have you built production AI systems?</b></summary>
 <br/>
-
-A multi-tenant AI chatbot SaaS with an embeddable widget and a RAG pipeline on pgvector and BullMQ, and [SourceSense.ai](https://github.com/Jeet-web2026/sourceAI), a document Q&A platform.
-
+Yes. I built a <b>multi-tenant AI chatbot SaaS</b> with an embeddable widget and a RAG pipeline powered by <code>pgvector</code> and <code>BullMQ</code>, as well as <b>SourceSense.ai</b>—a document Q&amp;A platform where every answer is traceable back to its source.
 </details>
 
 <details>
-<summary>Have you handled sensitive data?</summary>
+<summary><b>Have you handled sensitive or regulated data?</b></summary>
 <br/>
-
-Yes. On [KinPath Surrogacy](https://kinpathsurrogacy.com/) I work with role-based access, encrypted storage, audit logs and secure documents on AWS S3.
-
+Yes. On <b>KinPath Surrogacy</b>, I work on HIPAA-compliant workflows featuring role-based access control (RBAC), encrypted storage, audit logging, and secure medical/legal document handling on <b>AWS S3</b>.
 </details>
 
 <details>
-<summary>How can I reach you?</summary>
+<summary><b>What kind of roles am I open to?</b></summary>
 <br/>
-
-Email [jeetnath2110@gmail.com](mailto:jeetnath2110@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/itz-jit-nath/).
-
+Open to <b>Backend</b>, <b>Full-Stack</b>, and <b>AI Full-Stack Engineer</b> roles (Node.js, NestJS, React/Next.js, RAG &amp; agentic workflows).
 </details>
 
-## Tech stack
+<details>
+<summary><b>How can you reach me?</b></summary>
+<br/>
+Shoot me an email at <a href="mailto:jeetnath2110@gmail.com">jeetnath2110@gmail.com</a> or connect with me on <a href="https://www.linkedin.com/in/itz-jit-nath/">LinkedIn</a>.
+</details>
 
-| Area | Tools |
-|---|---|
-| Languages | <img alt="TypeScript" title="TypeScript" src="https://skillicons.dev/icons?i=ts" height="40"/> <img alt="JavaScript" title="JavaScript" src="https://skillicons.dev/icons?i=js" height="40"/> |
-| Backend | <img alt="Node.js" title="Node.js" src="https://skillicons.dev/icons?i=nodejs" height="40"/> <img alt="NestJS" title="NestJS" src="https://skillicons.dev/icons?i=nestjs" height="40"/><br/>REST APIs, microservices |
-| Frontend | <img alt="React" title="React" src="https://skillicons.dev/icons?i=react" height="40"/> <img alt="Next.js" title="Next.js" src="https://skillicons.dev/icons?i=nextjs" height="40"/> <img alt="Tailwind CSS" title="Tailwind CSS" src="https://skillicons.dev/icons?i=tailwind" height="40"/><br/>shadcn/ui |
-| Data | <img alt="PostgreSQL" title="PostgreSQL" src="https://skillicons.dev/icons?i=postgres" height="40"/> <img alt="MySQL" title="MySQL" src="https://skillicons.dev/icons?i=mysql" height="40"/><br/>pgvector |
-| Infrastructure and tools | <img alt="AWS" title="AWS" src="https://skillicons.dev/icons?i=aws" height="40"/> <img alt="Git" title="Git" src="https://skillicons.dev/icons?i=git" height="40"/> <img alt="GitHub" title="GitHub" src="https://skillicons.dev/icons?i=github" height="40"/><br/>S3, BullMQ |
+---
 
-<p align="right"><a href="#top">Back to top</a></p>
+## Tech Stack
 
-## Selected work
+| Category | Core Tools & Technologies |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js" height="32" alt="TypeScript, JavaScript"/> <br/> `TypeScript` `JavaScript` |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express" height="32" alt="Node.js, NestJS, Express"/> <br/> `Node.js` `NestJS` `REST APIs` `Microservices` `BullMQ` |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" height="32" alt="React, Next.js, Tailwind CSS"/> <br/> `React` `Next.js` `Tailwind CSS` `shadcn/ui` |
+| **Data & AI** | <img src="https://skillicons.dev/icons?i=postgres,mysql,redis" height="32" alt="PostgreSQL, MySQL, Redis"/> <br/> `PostgreSQL` `pgvector` `MySQL` `Redis` `RAG Pipelines` |
+| **Cloud & Tools** | <img src="https://skillicons.dev/icons?i=aws,git,github" height="32" alt="AWS, Git, GitHub"/> <br/> `AWS (S3)` `Git` `GitHub` |
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
+---
+
+## Selected Work
 
 <details open>
-<summary><b>KinPath Surrogacy</b> | Jan 2026 - present</summary>
+<summary><b>KinPath Surrogacy</b> &nbsp;·&nbsp; <i>Jan 2026 – Present</i></summary>
 <br/>
+A full-featured surrogacy services platform connecting intended parents, surrogates, donors, and internal operations teams.
 
-[Visit the site](https://kinpathsurrogacy.com/)
-
-A surrogacy services platform for intended parents, surrogates, donors and internal teams.
-
-- REST APIs on a microservices architecture for user management and healthcare workflows
-- HIPAA-compliant data handling with role-based access, encrypted storage and audit logs
-- Secure medical and legal document handling on AWS S3
-- Process tracking and multi-role communication, covered by unit and API tests
-
+- Designed and built REST APIs on a **microservices architecture** for multi-role user management and healthcare workflows.
+- Implemented **HIPAA-compliant data handling** with granular RBAC, encrypted storage, and comprehensive audit logs.
+- Built secure medical and legal document management backed by **AWS S3**.
+- Delivered process tracking and multi-role communication modules, covered by unit and API integration tests.
 </details>
 
 <details>
-<summary><b>Reclaim Your Mind</b> | Nov 2025 - present</summary>
+<summary><b>Reclaim Your Mind</b> &nbsp;·&nbsp; <i>Nov 2025 – Present</i></summary>
 <br/>
+A mental health tracking and wellness platform.
 
-A mental health tracking platform.
-
-- Built core APIs, database models and business logic for the first delivery phase, which received strong client feedback
-- Added features and frontend-backend integration, with unit and API tests
-
+- Architected the core APIs, database models, and business logic for the initial delivery phase, earning strong client feedback.
+- Built full-stack features and seamless frontend-backend integrations backed by unit and API tests.
 </details>
 
 <details>
-<summary><b>More projects</b> | AI, mobility, HR and healthcare</summary>
+<summary><b>More Projects</b> &nbsp;·&nbsp; <i>AI, Mobility, HR Tech &amp; Healthcare</i></summary>
 <br/>
 
-| Project | Summary |
-|---|---|
-| [SourceSense.ai](https://github.com/Jeet-web2026/sourceAI) | Document Q&A with answers traceable to the source |
-| AI chatbot SaaS | Multi-tenant NestJS and Next.js monorepo with an embeddable widget and a RAG pipeline (pgvector, BullMQ) |
-| iDrive.SG | Fleet and booking APIs for a vehicle rental platform in Singapore |
-| HR ERP | Employee lifecycle management with role-based workflows |
-| Hospital management system | Patient records, scheduling and staff access control |
+| Project | Overview |
+| :--- | :--- |
+| **SourceSense.ai** | Document Q&amp;A platform with source-traceable AI answers. |
+| **AI Chatbot SaaS** | Multi-tenant NestJS + Next.js monorepo with an embeddable widget and async RAG pipeline (`pgvector`, `BullMQ`). |
+| **iDrive.SG** | Fleet management and booking APIs for a vehicle rental platform in Singapore. |
+| **HR ERP** | Employee lifecycle management system with role-based approval workflows. |
+| **Hospital Management System** | Patient records, appointment scheduling, and staff access control. |
 
 </details>
 
-<p align="right"><a href="#top">Back to top</a></p>
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
+---
 
 ## Experience
 
 <details open>
-<summary><b>Software Engineer, Tech Exactly, Kolkata</b> (Nov 2025 - present)</summary>
+<summary><b>Software Engineer</b> — Tech Exactly, Kolkata &nbsp;·&nbsp; <i>Nov 2025 – Present</i></summary>
 <br/>
 
-- Build backend services in Node.js and NestJS, and ship full stack features with React and Next.js
-- Work across healthcare, HR tech and AI platform products
-
+- Engineer scalable backend services using **Node.js** and **NestJS**, and ship end-to-end features with **React** and **Next.js**.
+- Build production products spanning healthcare, HR tech, and AI platforms.
 </details>
 
 <details>
-<summary><b>Backend Developer, Fusion Techlab, Kolkata</b> (Jul 2025 - Nov 2025)</summary>
+<summary><b>Backend Developer</b> — Fusion Techlab, Kolkata &nbsp;·&nbsp; <i>Jul 2025 – Nov 2025</i></summary>
 <br/>
 
-- Developed REST APIs with authentication and authorisation, and integrated them with frontend components
-
+- Developed secure REST APIs with authentication and authorization flows, integrating cleanly with frontend applications.
 </details>
 
 <details>
-<summary><b>Web Developer, DIGITYX, Dumdum</b> (Apr 2024 - Jul 2025)</summary>
+<summary><b>Web Developer</b> — DIGITYX, Dumdum &nbsp;·&nbsp; <i>Apr 2024 – Jul 2025</i></summary>
 <br/>
 
-- Built several LMS platforms from scratch with admin, instructor and student roles
-- Delivered client projects end to end, independently, to production
-
+- Built multiple LMS platforms from scratch with dedicated admin, instructor, and student portals.
+- Owned client projects end-to-end—from initial development through to production deployment.
 </details>
 
-<p align="right"><a href="#top">Back to top</a></p>
-
-## Education
-
-- Bachelor of Computer Applications, Indira Gandhi National Open University (distance learning)
-- Higher Secondary, Nangi High School, Kolkata
+<p align="right"><a href="#top">↑ Back to top</a></p>
 
 ---
 
-<p align="center">
-  Open to Full Stack Developer roles (Node.js, NestJS and React/Next.js).<br/>
-  <a href="mailto:jeetnath2110@gmail.com">jeetnath2110@gmail.com</a> | Languages: English, Hindi, Bengali
-</p>
+## Education
+
+- **Bachelor of Computer Applications (BCA)** — Indira Gandhi National Open University *(Distance Learning)*
+- **Higher Secondary (Class 12)** — Nangi High School, Kolkata
+
+---
+
+<div align="center">
+
+**Let's build something great together.**  
+Open to **Full-Stack / Backend / AI Engineer** opportunities.
+
+<a href="mailto:jeetnath2110@gmail.com">jeetnath2110@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/itz-jit-nath/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://personal-portfolio-neon-nine.vercel.app/">Portfolio</a>  
+<sub>Languages: English · Hindi · Bengali</sub>
+
+</div>
